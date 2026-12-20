@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattylll.github.io/cmbkhbr-2026-q4-03-second-charge-bridging-loan/sitemap.xml
